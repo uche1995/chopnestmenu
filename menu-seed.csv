@@ -1,0 +1,151 @@
+seed_key,section,category,name,price_naira,price_minor_units,is_listed,is_available,requires_admin_review,internal_notes,display_order
+regulars-regular-meals-proteins-crispy-chicken,Regulars,Regular Meals & Proteins,Crispy Chicken,3000,300000,true,true,false,,1
+regulars-regular-meals-proteins-chicken-nugget,Regulars,Regular Meals & Proteins,Chicken Nugget,3000,300000,true,true,false,,2
+regulars-regular-meals-proteins-suya-chicken,Regulars,Regular Meals & Proteins,Suya Chicken,6000,600000,true,true,false,,3
+regulars-regular-meals-proteins-peppered-beef,Regulars,Regular Meals & Proteins,Peppered Beef,2000,200000,true,true,false,,4
+regulars-regular-meals-proteins-peppered-goat-meat,Regulars,Regular Meals & Proteins,Peppered Goat Meat,2000,200000,true,true,false,,5
+regulars-regular-meals-proteins-peppered-turkey,Regulars,Regular Meals & Proteins,Peppered Turkey,7000,700000,true,true,false,,6
+regulars-regular-meals-proteins-white-rice-stew,Regulars,Regular Meals & Proteins,White Rice & Stew,3000,300000,true,true,false,,7
+regulars-rice-specialties-jollof-rice,Regulars,Rice Specialties,Jollof Rice,3000,300000,true,true,false,,1
+regulars-rice-specialties-fried-rice,Regulars,Rice Specialties,Fried Rice,3000,300000,true,true,false,,2
+regulars-rice-specialties-asun-rice,Regulars,Rice Specialties,Asun Rice,4000,400000,true,true,false,,3
+regulars-rice-specialties-native-rice,Regulars,Rice Specialties,Native Rice,3000,300000,true,true,false,,4
+regulars-rice-specialties-jambalaya-rice,Regulars,Rice Specialties,Jambalaya Rice,4000,400000,true,true,false,,5
+regulars-rice-specialties-basmati-rice,Regulars,Rice Specialties,Basmati Rice,4000,400000,true,true,false,,6
+regulars-rice-specialties-turkey-rice,Regulars,Rice Specialties,Turkey Rice,10000,1000000,true,true,false,,7
+regulars-sides-extras-coleslaw,Regulars,Sides & Extras,Coleslaw,1000,100000,true,true,false,,1
+regulars-sides-extras-egg-sauce,Regulars,Sides & Extras,Egg Sauce,2500,250000,true,true,false,,2
+regulars-soups-egusi-soup,Regulars,Soups,Egusi Soup,3000,300000,true,true,false,,1
+regulars-soups-oha-soup,Regulars,Soups,Oha Soup,3000,300000,true,true,false,,2
+regulars-soups-bitter-leaf-soup,Regulars,Soups,Bitter Leaf Soup,3000,300000,true,true,false,,3
+regulars-soups-vegetable-soup,Regulars,Soups,Vegetable Soup,4000,400000,true,true,false,,4
+regulars-soups-okro-soup,Regulars,Soups,Okro Soup,3000,300000,true,true,false,,5
+regulars-soups-ogbono-soup,Regulars,Soups,Ogbono Soup,3000,300000,true,true,false,,6
+regulars-pasta-menu-stir-fry-pasta,Regulars,Pasta Menu,Stir-Fry Pasta,4000,400000,true,true,false,,1
+regulars-pasta-menu-jollof-pasta,Regulars,Pasta Menu,Jollof Pasta,3000,300000,true,true,false,,2
+restaurant-menu-proteins-menu-chicken-chasseur,Restaurant Menu,Proteins Menu,Chicken Chasseur,8000,800000,true,true,false,,1
+restaurant-menu-proteins-menu-beef-stroganoff,Restaurant Menu,Proteins Menu,Beef Stroganoff,8000,800000,true,true,false,,2
+restaurant-menu-proteins-menu-chicken-kebab,Restaurant Menu,Proteins Menu,Chicken Kebab,8000,800000,true,true,false,,3
+restaurant-menu-proteins-menu-beef-kebab,Restaurant Menu,Proteins Menu,Beef Kebab,6000,600000,true,true,false,,4
+restaurant-menu-proteins-menu-prawn-in-chilli-sauce,Restaurant Menu,Proteins Menu,Prawn in Chilli Sauce,8000,800000,true,true,false,,5
+restaurant-menu-proteins-menu-chicken-in-chilli-sauce,Restaurant Menu,Proteins Menu,Chicken in Chilli Sauce,8000,800000,true,true,false,,6
+restaurant-menu-proteins-menu-bbq-chicken,Restaurant Menu,Proteins Menu,BBQ Chicken,6000,600000,true,true,false,,7
+restaurant-menu-proteins-menu-singaporean-chilli-chicken,Restaurant Menu,Proteins Menu,Singaporean Chilli Chicken,8000,800000,true,true,false,,8
+restaurant-menu-proteins-menu-peppered-beef,Restaurant Menu,Proteins Menu,Peppered Beef,8000,800000,true,true,false,,9
+restaurant-menu-proteins-menu-peppered-goat-meat,Restaurant Menu,Proteins Menu,Peppered Goat Meat,8000,800000,true,true,false,,10
+restaurant-menu-proteins-menu-fish-in-hot-plate,Restaurant Menu,Proteins Menu,Fish in Hot Plate,15000,1500000,true,false,false,on_hold,11
+restaurant-menu-proteins-menu-peppered-turkey,Restaurant Menu,Proteins Menu,Peppered Turkey,7000,700000,true,true,false,,12
+restaurant-menu-proteins-menu-full-chicken-kebab,Restaurant Menu,Proteins Menu,Full Chicken Kebab,30000,3000000,true,true,false,,13
+restaurant-menu-proteins-menu-full-bbq-catfish,Restaurant Menu,Proteins Menu,Full BBQ Catfish,30000,3000000,true,true,false,,14
+restaurant-menu-proteins-menu-chicken-mushrooms,Restaurant Menu,Proteins Menu,Chicken Mushrooms,8000,800000,true,true,false,,15
+restaurant-menu-pasta-menu-spaghetti-bolognese,Restaurant Menu,Pasta Menu,Spaghetti Bolognese,7000,700000,true,true,false,,1
+restaurant-menu-pasta-menu-stir-fry-pasta,Restaurant Menu,Pasta Menu,Stir-Fry Pasta,7000,700000,true,true,false,,2
+restaurant-menu-pasta-menu-seafood-pasta,Restaurant Menu,Pasta Menu,Seafood Pasta,15000,1500000,true,true,false,,3
+restaurant-menu-pasta-menu-seafood-alfredo-pasta,Restaurant Menu,Pasta Menu,Seafood Alfredo Pasta,15000,1500000,true,true,false,,4
+restaurant-menu-pasta-menu-jollof-pasta,Restaurant Menu,Pasta Menu,Jollof Pasta,6000,600000,true,true,false,,5
+restaurant-menu-main-dishes-chicken-curry-sauce-white-rice,Restaurant Menu,Main Dishes,Chicken Curry Sauce & White Rice,8000,800000,true,true,false,,1
+restaurant-menu-main-dishes-white-rice-stew,Restaurant Menu,Main Dishes,White Rice & Stew,4000,400000,true,true,false,,2
+restaurant-menu-main-dishes-efo-riro-with-rice,Restaurant Menu,Main Dishes,Efo Riro with Rice,7000,700000,true,true,false,,3
+restaurant-menu-main-dishes-grilled-fish-plantain,Restaurant Menu,Main Dishes,Grilled Fish & Plantain,12000,1200000,true,true,false,,4
+restaurant-menu-main-dishes-chicken-scallop,Restaurant Menu,Main Dishes,Chicken Scallop,7000,700000,false,false,true,review: exact name,5
+restaurant-menu-main-dishes-mongolian-beef,Restaurant Menu,Main Dishes,Mongolian Beef,6000,600000,true,true,false,,6
+restaurant-menu-rice-specialties-jollof-rice,Restaurant Menu,Rice Specialties,Jollof Rice,5000,500000,true,true,false,,1
+restaurant-menu-rice-specialties-native-rice,Restaurant Menu,Rice Specialties,Native Rice,6000,600000,true,true,false,,2
+restaurant-menu-rice-specialties-coconut-rice,Restaurant Menu,Rice Specialties,Coconut Rice,6000,600000,true,true,false,,3
+restaurant-menu-rice-specialties-pineapple-rice,Restaurant Menu,Rice Specialties,Pineapple Rice,7000,700000,true,true,false,,4
+restaurant-menu-rice-specialties-fried-rice,Restaurant Menu,Rice Specialties,Fried Rice,5000,500000,true,true,false,,5
+restaurant-menu-rice-specialties-chicken-satay-rice,Restaurant Menu,Rice Specialties,Chicken Satay & Rice,10000,1000000,true,true,false,,6
+restaurant-menu-rice-specialties-asun-rice,Restaurant Menu,Rice Specialties,Asun Rice,6000,600000,true,true,false,,7
+restaurant-menu-rice-specialties-jambalaya-rice,Restaurant Menu,Rice Specialties,Jambalaya Rice,9000,900000,true,true,false,,8
+restaurant-menu-rice-specialties-special-fried-rice,Restaurant Menu,Rice Specialties,Special Fried Rice,7000,700000,true,true,false,,9
+restaurant-menu-rice-specialties-macroy-rice,Restaurant Menu,Rice Specialties,Macroy Rice,7000,700000,true,true,false,,10
+restaurant-menu-rice-specialties-basmati-rice,Restaurant Menu,Rice Specialties,Basmati Rice,8000,800000,true,true,false,,11
+restaurant-menu-rice-specialties-turkey-rice,Restaurant Menu,Rice Specialties,Turkey Rice,10000,1000000,true,true,false,,12
+restaurant-menu-rice-specialties-chopnest-signature-coconut-rice,Restaurant Menu,Rice Specialties,Chopnest Signature Coconut Rice,8000,800000,true,true,false,,13
+restaurant-menu-rice-specialties-ofada-rice,Restaurant Menu,Rice Specialties,Ofada Rice,8000,800000,true,true,false,,14
+restaurant-menu-breakfast-menu-local-breakfast,Restaurant Menu,Breakfast Menu,Local Breakfast,8000,800000,true,true,false,,1
+restaurant-menu-breakfast-menu-english-breakfast,Restaurant Menu,Breakfast Menu,English Breakfast,10000,1000000,true,true,false,,2
+restaurant-menu-breakfast-menu-nigerian-breakfast,Restaurant Menu,Breakfast Menu,Nigerian Breakfast,8000,800000,true,true,false,,3
+restaurant-menu-sandwiches-burgers-chopnest-club-sandwich,Restaurant Menu,Sandwiches & Burgers,Chopnest Club Sandwich,7000,700000,true,true,false,,1
+restaurant-menu-sandwiches-burgers-chicken-sub,Restaurant Menu,Sandwiches & Burgers,Chicken Sub,7000,700000,true,true,false,,2
+restaurant-menu-sandwiches-burgers-traditional-hotdog,Restaurant Menu,Sandwiches & Burgers,Traditional Hotdog,7000,700000,true,true,false,,3
+restaurant-menu-sandwiches-burgers-egg-sauce-sandwich,Restaurant Menu,Sandwiches & Burgers,Egg Sauce Sandwich,7000,700000,true,true,false,,4
+restaurant-menu-sandwiches-burgers-philly-cheese-steak,Restaurant Menu,Sandwiches & Burgers,Philly Cheese Steak,7000,700000,true,true,false,,5
+restaurant-menu-appetizers-popcorn,Restaurant Menu,Appetizers,Popcorn,1500,150000,false,false,true,review: size label,1
+restaurant-menu-appetizers-small-popcorn,Restaurant Menu,Appetizers,Small Popcorn,1000,100000,false,false,true,review: size label,2
+restaurant-menu-appetizers-deviled-eggs,Restaurant Menu,Appetizers,Deviled Eggs,2500,250000,true,true,false,,3
+restaurant-menu-soups-oha-soup,Restaurant Menu,Soups,Oha Soup,5000,500000,true,true,false,,1
+restaurant-menu-soups-egusi-soup,Restaurant Menu,Soups,Egusi Soup,5000,500000,true,true,false,,2
+restaurant-menu-soups-bitter-leaf-soup,Restaurant Menu,Soups,Bitter Leaf Soup,5000,500000,true,true,false,,3
+restaurant-menu-soups-white-soup,Restaurant Menu,Soups,White Soup,6000,600000,true,true,false,,4
+restaurant-menu-soups-ukpo-okro,Restaurant Menu,Soups,Ukpo Okro,5000,500000,true,true,false,,5
+restaurant-menu-soups-okro-soup,Restaurant Menu,Soups,Okro Soup,5000,500000,true,true,false,,6
+restaurant-menu-soups-ogbono-soup,Restaurant Menu,Soups,Ogbono Soup,5000,500000,true,true,false,,7
+restaurant-menu-soups-fisherman-soup,Restaurant Menu,Soups,Fisherman Soup,25000,2500000,true,true,false,,8
+restaurant-menu-soups-seafood-okro,Restaurant Menu,Soups,Seafood Okro,25000,2500000,true,true,false,,9
+restaurant-menu-soups-vegetable-soup,Restaurant Menu,Soups,Vegetable Soup,6000,600000,true,true,false,,10
+restaurant-menu-proteins-grills-chicken-and-yam-chips-with-coleslaw,Restaurant Menu,Proteins & Grills,Chicken and Yam Chips with Coleslaw,6000,600000,true,true,false,,1
+restaurant-menu-proteins-grills-fish-fillet-and-chips,Restaurant Menu,Proteins & Grills,Fish Fillet and Chips,6000,600000,true,true,false,,2
+restaurant-menu-proteins-grills-fish,Restaurant Menu,Proteins & Grills,Fish,5000,500000,true,true,false,,3
+restaurant-menu-proteins-grills-gizzard,Restaurant Menu,Proteins & Grills,Gizzard,,,false,false,true,Price pending,4
+restaurant-menu-proteins-grills-snail,Restaurant Menu,Proteins & Grills,Snail,,,false,false,true,Price pending,5
+restaurant-menu-sides-extras-chips,Restaurant Menu,Sides & Extras,Chips,2000,200000,true,true,false,,1
+restaurant-menu-sides-extras-fruit-salad,Restaurant Menu,Sides & Extras,Fruit Salad,3500,350000,true,true,false,,2
+restaurant-menu-sides-extras-egg-sauce,Restaurant Menu,Sides & Extras,Egg Sauce,3000,300000,true,true,false,,3
+restaurant-menu-sides-extras-warm-chicken-salad,Restaurant Menu,Sides & Extras,Warm Chicken Salad,,,false,false,true,Price pending,4
+restaurant-menu-sides-extras-coleslaw,Restaurant Menu,Sides & Extras,Coleslaw,2000,200000,true,true,false,,5
+bakery-snacks-bread-normal-bread,Bakery & Snacks,Bread,Normal Bread,1500,150000,true,true,false,,1
+bakery-snacks-bread-sardine-bread,Bakery & Snacks,Bread,Sardine Bread,2000,200000,false,false,true,review: provisional name,2
+bakery-snacks-pastries-meat-pie,Bakery & Snacks,Pastries,Meat Pie,1200,120000,true,true,false,,1
+bakery-snacks-pastries-chicken-pie,Bakery & Snacks,Pastries,Chicken Pie,1200,120000,true,true,false,,2
+bakery-snacks-pastries-beef-roll,Bakery & Snacks,Pastries,Beef Roll,1500,150000,true,true,false,,3
+bakery-snacks-local-snacks-akara,Bakery & Snacks,Local Snacks,Akara,,,false,false,true,Price pending,1
+drinks-cocktails-pina-colada,Drinks,Cocktails,Pina Colada,8000,800000,true,true,false,,1
+drinks-cocktails-virgin-colada,Drinks,Cocktails,Virgin Colada,8000,800000,true,true,false,,2
+drinks-cocktails-long-island-tea,Drinks,Cocktails,Long Island Tea,8000,800000,true,true,false,,3
+drinks-cocktails-sex-on-the-beach,Drinks,Cocktails,Sex on the Beach,8000,800000,true,true,false,,4
+drinks-cocktails-tequila-sunrise,Drinks,Cocktails,Tequila Sunrise,8000,800000,true,true,false,,5
+drinks-cocktails-jamaica,Drinks,Cocktails,Jamaica,8000,800000,true,true,false,,6
+drinks-cocktails-margarita,Drinks,Cocktails,Margarita,8000,800000,true,true,false,,7
+drinks-cocktails-wet-pussy,Drinks,Cocktails,Wet Pussy,8000,800000,true,true,false,,8
+drinks-cocktails-bloody-mary,Drinks,Cocktails,Bloody Mary,8000,800000,true,true,false,,9
+drinks-mocktails-chapman,Drinks,Mocktails,Chapman,8000,800000,true,true,false,,1
+drinks-mocktails-sunrise,Drinks,Mocktails,Sunrise,8000,800000,true,true,false,,2
+drinks-mocktails-blue-moon,Drinks,Mocktails,Blue Moon,8000,800000,true,true,false,,3
+drinks-mocktails-virgin-mojito,Drinks,Mocktails,Virgin Mojito,8000,800000,true,true,false,,4
+drinks-smoothies-plain-fruit,Drinks,Smoothies,Plain Fruit,7000,700000,true,true,false,,1
+drinks-smoothies-vanilla-paradise,Drinks,Smoothies,Vanilla Paradise,7000,700000,true,true,false,,2
+drinks-smoothies-fresh-juice,Drinks,Smoothies,Fresh Juice,7000,700000,true,true,false,,3
+drinks-smoothies-berries-shake,Drinks,Smoothies,Berries Shake,7000,700000,true,true,false,,4
+drinks-milkshakes-vanilla-milkshake,Drinks,Milkshakes,Vanilla Milkshake,10000,1000000,true,true,false,,1
+drinks-milkshakes-strawberry-milkshake,Drinks,Milkshakes,Strawberry Milkshake,10000,1000000,true,true,false,,2
+drinks-milkshakes-chocolate-milkshake,Drinks,Milkshakes,Chocolate Milkshake,10000,1000000,true,true,false,,3
+drinks-milkshakes-oreo-milkshake,Drinks,Milkshakes,Oreo Milkshake,10500,1050000,true,true,false,,4
+drinks-bottled-beverages-4th-street,Drinks,Bottled Beverages,4th Street,25000,2500000,false,false,true,review: price,1
+drinks-bottled-beverages-andre,Drinks,Bottled Beverages,Andre,20000,2000000,true,true,false,,2
+drinks-bottled-beverages-chamdor,Drinks,Bottled Beverages,Chamdor,20000,2000000,true,true,false,,3
+drinks-bottled-beverages-agor,Drinks,Bottled Beverages,Agor,15000,1500000,true,true,false,,4
+drinks-bottled-beverages-four-cousins,Drinks,Bottled Beverages,Four Cousins,15000,1500000,true,true,false,,5
+drinks-bottled-beverages-lamothe-parrot,Drinks,Bottled Beverages,Lamothe Parrot,15000,1500000,false,false,true,review: spelling,6
+drinks-bottled-beverages-martinelli-s,Drinks,Bottled Beverages,Martinelli's,20000,2000000,true,true,false,,7
+drinks-energy-drinks-monster,Drinks,Energy Drinks,Monster,3000,300000,true,true,false,,1
+drinks-energy-drinks-power-horse,Drinks,Energy Drinks,Power Horse,3000,300000,true,true,false,,2
+drinks-energy-drinks-pure-heaven,Drinks,Energy Drinks,Pure Heaven,2500,250000,true,true,false,,3
+drinks-health-drinks-health-drink-soursop,Drinks,Health Drinks,Health Drink (Soursop),2500,250000,true,true,false,,1
+drinks-health-drinks-evron,Drinks,Health Drinks,Evron,5000,500000,true,true,false,,2
+drinks-soft-drinks-dairy-big-hollandia,Drinks,Soft Drinks & Dairy,Big Hollandia,4000,400000,true,true,false,,1
+drinks-soft-drinks-dairy-small-hollandia,Drinks,Soft Drinks & Dairy,Small Hollandia,2000,200000,true,true,false,,2
+drinks-soft-drinks-dairy-big-exotic,Drinks,Soft Drinks & Dairy,Big Exotic,4000,400000,true,true,false,,3
+drinks-soft-drinks-dairy-small-exotic,Drinks,Soft Drinks & Dairy,Small Exotic,2000,200000,true,true,false,,4
+drinks-soft-drinks-dairy-5-alive-juice,Drinks,Soft Drinks & Dairy,5 Alive Juice,2500,250000,true,true,false,,5
+drinks-soft-drinks-dairy-pulpy-5-alive,Drinks,Soft Drinks & Dairy,Pulpy (5 Alive),2500,250000,true,true,false,,6
+drinks-canned-soft-drinks-canned-malt,Drinks,Canned & Soft Drinks,Canned Malt,2000,200000,true,true,false,,1
+drinks-canned-soft-drinks-canned-exotic,Drinks,Canned & Soft Drinks,Canned Exotic,1500,150000,true,true,false,,2
+drinks-canned-soft-drinks-canned-coke,Drinks,Canned & Soft Drinks,Canned Coke,1500,150000,true,true,false,,3
+drinks-canned-soft-drinks-canned-fanta,Drinks,Canned & Soft Drinks,Canned Fanta,1500,150000,true,true,false,,4
+drinks-canned-soft-drinks-coke,Drinks,Canned & Soft Drinks,Coke,1000,100000,true,true,false,,5
+drinks-canned-soft-drinks-fanta,Drinks,Canned & Soft Drinks,Fanta,1000,100000,true,true,false,,6
+drinks-water-bottled-water,Drinks,Water,Bottled Water,1000,100000,true,true,false,,1
+packaging-packaging-takeaway-pack,Packaging,Packaging,Takeaway Pack,1000,100000,true,true,false,,1
+packaging-packaging-bag,Packaging,Packaging,Bag,1000,100000,true,true,false,,2
+packaging-packaging-plastic,Packaging,Packaging,Plastic,500,50000,false,false,true,review: exact name,3
